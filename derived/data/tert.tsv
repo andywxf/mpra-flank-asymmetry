@@ -1,0 +1,17 @@
+group	mode	universe	analysis	split	status	left_pp	anchor_pp	right_pp	pseudo_pp	delta_pp	reason
+TERT-GBM	paired	fixed12	barcode_cross_avg	1,2	evaluated	66.6666666667	75	16.6666666667	41.6666666667	33.3333333333	
+TERT-GBM	paired	all_32B1_complete	barcode_cross_avg	1,2,3	evaluated	61.1111111111	75	61.1111111111	61.1111111111	13.8888888889	
+TERT-GBM	union	fixed12	barcode_cross_avg	1,2	evaluated	66.6666666667	75	16.6666666667	41.6666666667	33.3333333333	
+TERT-GBM	union	all_32B1_complete	barcode_cross_avg	1,2,3	evaluated	58.3333333333	77.7777777778	63.8888888889	61.1111111111	16.6666666667	
+TERT-GBM-SiGABPA	paired	fixed12	barcode_cross_avg	1,2	evaluated	41.6666666667	8.3333333333	66.6666666667	54.1666666667	-45.8333333333	
+TERT-GBM-SiGABPA	paired	all_32B1_complete	barcode_cross_avg	1,2,3	evaluated	58.3333333333	13.8888888889	63.8888888889	61.1111111111	-47.2222222222	
+TERT-GBM-SiGABPA	union	fixed12	barcode_cross_avg	1,2	evaluated	50	16.6666666667	75	62.5	-45.8333333333	
+TERT-GBM-SiGABPA	union	all_32B1_complete	barcode_cross_avg	1,2,3	evaluated	55.5555555556	19.4444444444	66.6666666667	61.1111111111	-41.6666666667	
+TERT-GBM-SiScramble	paired	fixed12	barcode_cross_avg	1,2	evaluated	33.3333333333	66.6666666667	50	41.6666666667	25	
+TERT-GBM-SiScramble	paired	all_32B1_complete	barcode_cross_avg	1,2	evaluated	33.3333333333	66.6666666667	50	41.6666666667	25	
+TERT-GBM-SiScramble	union	fixed12	barcode_cross_avg	1,2	evaluated	33.3333333333	41.6666666667	50	41.6666666667	0	
+TERT-GBM-SiScramble	union	all_32B1_complete	barcode_cross_avg	1,2	evaluated	33.3333333333	41.6666666667	50	41.6666666667	0	
+TERT-HEK	paired	fixed12	barcode_cross_avg	1,2	evaluated	41.6666666667	33.3333333333	33.3333333333	37.5	-4.1666666667	
+TERT-HEK	paired	all_32B1_complete	barcode_cross_avg	1,2,3	evaluated	41.6666666667	30.5555555556	50	45.8333333333	-15.2777777778	
+TERT-HEK	union	fixed12	barcode_cross_avg	1,2	evaluated	41.6666666667	33.3333333333	33.3333333333	37.5	-4.1666666667	
+TERT-HEK	union	all_32B1_complete	barcode_cross_avg	1,2,3	evaluated	41.6666666667	33.3333333333	50	45.8333333333	-12.5	

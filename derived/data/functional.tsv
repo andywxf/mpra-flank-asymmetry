@@ -1,0 +1,7 @@
+score	stage	n	support	gap	lo95	hi95
+single	pre	51	True	2.7454742	1.0297082	4.6507461
+single	post	51	True	2.7589571	1.0241629	4.66823
+single	post-pre	51	True	0.0134829	-0.5904241	0.5461108
+panel	pre	51	True	4.2758098	1.5541906	7.1417712
+panel	post	51	True	4.3284029	1.5604148	7.1897021
+panel	post-pre	51	True	0.0525931	-0.9374876	0.982408
